@@ -1,0 +1,9 @@
+{
+  "id": "os-local-paragraph-jump",
+  "name": "Paragraph Jump",
+  "version": "1.0.0",
+  "minAppVersion": "1.13.0",
+  "description": "Move the cursor to the previous or next blank line, like cursorMove with prevBlankLine and nextBlankLine in VS Code.",
+  "author": "Ole Strøm",
+  "isDesktopOnly": false
+}

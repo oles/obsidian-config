@@ -1,0 +1,9 @@
+{
+  "id": "os-local-alt-scroll-speed",
+  "name": "Alt Scroll Speed",
+  "version": "1.0.0",
+  "minAppVersion": "1.13.0",
+  "description": "Scroll faster while holding Alt, like VS Code's fast scrolling.",
+  "author": "Ole Strøm",
+  "isDesktopOnly": true
+}

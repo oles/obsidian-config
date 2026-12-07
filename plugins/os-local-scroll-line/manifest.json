@@ -1,0 +1,9 @@
+{
+  "id": "os-local-scroll-line",
+  "name": "Scroll Line",
+  "version": "1.0.0",
+  "minAppVersion": "1.13.0",
+  "description": "Scroll the editor one line at a time, like scrollLineUp and scrollLineDown in VS Code.",
+  "author": "Ole Strøm",
+  "isDesktopOnly": false
+}

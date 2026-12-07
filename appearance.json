@@ -1,0 +1,14 @@
+{
+  "accentColor": "",
+  "textFontFamily": "",
+  "monospaceFontFamily": "",
+  "showViewHeader": false,
+  "nativeMenus": false,
+  "baseFontSize": 15,
+  "enabledCssSnippets": [
+    "ui-tweaks"
+  ],
+  "theme": "moonstone",
+  "interfaceFontFamily": "",
+  "showRibbon": false
+}

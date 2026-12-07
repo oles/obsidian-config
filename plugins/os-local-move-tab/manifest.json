@@ -1,0 +1,9 @@
+{
+  "id": "os-local-move-tab",
+  "name": "Move Tab",
+  "version": "1.0.0",
+  "minAppVersion": "1.13.0",
+  "description": "Move the active tab left or right, like moveEditorLeftInGroup and moveEditorRightInGroup in VS Code.",
+  "author": "Ole Strøm",
+  "isDesktopOnly": false
+}

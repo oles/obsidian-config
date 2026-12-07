@@ -1,0 +1,102 @@
+body {
+  /* Adjusts the space above a heading when it follows a paragraph in Reading view (Default is 2.5). */
+  --heading-spacing: 3.5em;
+}
+
+/* Hides the vault name and settings buttons at the bottom of the left sidebar. */
+.workspace-sidedock-vault-profile {
+  display: none !important;
+}
+
+/* Hides the tab list dropdown at the right end of the tab bar. */
+.workspace-tab-header-tab-list {
+  display: none !important;
+}
+
+/* Dims folded headings, except on the line the cursor is on. */
+.HyperMD-header:not(.cm-active) .cm-fold-indicator.is-collapsed ~ .cm-header {
+  opacity: 0.45;
+}
+
+/* Hides the tab bar in a sidebar where Outline is the only tab. */
+.workspace-tab-header-container-inner:has(> .workspace-tab-header[data-type="outline"]:only-child) {
+  display: none;
+}
+
+/* Hides the "No file is open" message in empty tabs. */
+.workspace-tab-container .view-content .empty-state {
+  display: none;
+}
+
+/* Adds space between a heading and the line below it, unless that line is empty. */
+.cm-s-obsidian .cm-line.HyperMD-header + .cm-line:not(.HyperMD-header):not(:has(> br:only-child)) {
+  padding-top: 0.5rem;
+}
+
+/* Adds space above the first line of a note, unless it's a quote. */
+.cm-s-obsidian .cm-line:first-child:not(.HyperMD-quote) {
+  padding-top: 1.5rem;
+}
+
+/* Adds the same space above a quote on the first line, plus the usual space above quotes.
+   It has to be padding. CodeMirror doesn't count margins when it measures lines, so a margin
+   puts clicks and the cursor on the wrong line. */
+.cm-s-obsidian .cm-line.HyperMD-quote:first-child {
+  padding-top: 1.75rem;
+}
+
+/* Starts the quote border below that space, so it doesn't grow into the gap. */
+.cm-s-obsidian .cm-line.HyperMD-quote:first-child::before {
+  top: 1.5rem;
+}
+
+/* Adds space above headings in the editor. */
+.cm-s-obsidian .cm-line.HyperMD-header {
+  padding-top: 1.5rem;
+}
+
+/* Adds a little space above quotes. */
+.cm-s-obsidian .cm-line.HyperMD-quote {
+  padding-top: 0.25rem;
+}
+
+/* Removes that space between lines in the same quote. */
+.cm-s-obsidian .cm-line.HyperMD-quote + .cm-line.HyperMD-quote {
+  padding-top: 0;
+}
+
+/* Adds a little space below the last line of a quote. */
+.cm-s-obsidian .cm-line.HyperMD-quote:not(:has(+ .cm-line.HyperMD-quote)) {
+  padding-bottom: 0.25rem;
+}
+
+/* Hides the quote border on lazy lines, which continue a quote without starting with ">". */
+.cm-content > .HyperMD-quote.HyperMD-quote-lazy.cm-line::before {
+  display: none;
+}
+
+/* Softer colors for toggled buttons above the file explorer, like auto-reveal. */
+.nav-header .nav-buttons-container .clickable-icon.is-active {
+  background-color: var(--color-base-30);
+  color: var(--color-base-60);
+}
+
+/* Hides the Obsidian Templates folder when not focused. */
+.nav-files-container .tree-item.nav-folder.is-collapsed:has(.tree-item-self[data-path="Obsidian Templates"]) {
+  display: none;
+}
+
+/* Hides the empty "New tab" when it's the only tab in the main area, so the tab bar is empty. */
+.mod-root .workspace-tab-header[data-type="empty"]:only-child {
+  display: none;
+}
+
+/* Hides the + in the main area. It only opens empty tabs, and Ctrl+T creates a new note instead. */
+.mod-root .workspace-tab-header-new-tab {
+  display: none;
+}
+
+/* Gives the main area the same grey as the tab bar while that empty tab is all there is. */
+.workspace-split.mod-root:has(.workspace-tab-header[data-type="empty"]:only-child) {
+  --background-primary: var(--background-secondary);
+}
