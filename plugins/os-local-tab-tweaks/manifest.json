@@ -3,7 +3,7 @@
   "name": "Tab Tweaks",
   "version": "1.0.0",
   "minAppVersion": "1.13.0",
-  "description": "Open files in a new tab, or switch to the tab that already has the file open.",
+  "description": "Open files in a new tab, or switch to the tab that already has the file open. Files reopen where you left them.",
   "author": "Ole Strøm",
   "isDesktopOnly": false
 }
