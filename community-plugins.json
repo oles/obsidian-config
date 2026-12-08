@@ -1,7 +1,8 @@
 [
   "os-local-move-tab",
   "os-local-paragraph-jump",
-  "os-local-remember-position",
   "os-local-scroll-line",
-  "os-local-tab-tweaks"
+  "os-local-tab-tweaks",
+  "os-local-remember-position",
+  "os-local-alt-scroll-speed"
 ]
