@@ -1,0 +1,9 @@
+{
+  "id": "os-local-remember-position",
+  "name": "Remember Position",
+  "version": "1.0.0",
+  "minAppVersion": "1.13.0",
+  "description": "Reopen files where you left them, like workbench.editor.restoreViewState in VS Code.",
+  "author": "Ole Strøm",
+  "isDesktopOnly": false
+}
